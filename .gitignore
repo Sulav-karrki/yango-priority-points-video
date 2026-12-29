@@ -1,0 +1,23 @@
+# Secrets & credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+*secret*
+
+# Python / build / cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+out/
+
+# OS junk
+.DS_Store
+Thumbs.db
